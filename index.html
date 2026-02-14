@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anti-Gravity Motivation | Avant-Garde Experience</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@900&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Glow Follow Effect -->
+    <div class="glow-follow"></div>
+
+    <!-- Technical UI Overlay -->
+    <div class="tech-overlay">
+      <div class="tech-info">
+        <span class="tech-label">SYSTEM</span>
+        <span class="tech-value">ACTIVE</span>
+      </div>
+      <div class="tech-info">
+        <span class="tech-label">FPS</span>
+        <span class="tech-value" id="fps">60</span>
+      </div>
+      <div class="tech-info">
+        <span class="tech-label">GRAVITY</span>
+        <span class="tech-value">0.00</span>
+      </div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+      <!-- Hero Section -->
+      <section class="hero">
+        <h1 class="hero-title">
+          <span class="title-line">DEFY</span>
+          <span class="title-line">GRAVITY</span>
+        </h1>
+        <p class="hero-subtitle">Elevate Your Mindset Beyond Limits</p>
+      </section>
+
+      <!-- Floating Motivation Cards -->
+      <div class="cards-container">
+        <div class="motivation-card" data-float-speed="0.8">
+          <div class="card-inner">
+            <div class="card-number">01</div>
+            <h3 class="card-title">Rise Above</h3>
+            <p class="card-text">
+              Break free from the constraints of ordinary thinking. Your
+              potential knows no bounds.
+            </p>
+          </div>
+        </div>
+
+        <div class="motivation-card" data-float-speed="1.2">
+          <div class="card-inner">
+            <div class="card-number">02</div>
+            <h3 class="card-title">Weightless Dreams</h3>
+            <p class="card-text">
+              Let your aspirations float freely in the space of infinite
+              possibilities.
+            </p>
+          </div>
+        </div>
+
+        <div class="motivation-card" data-float-speed="0.6">
+          <div class="card-inner">
+            <div class="card-number">03</div>
+            <h3 class="card-title">Cosmic Vision</h3>
+            <p class="card-text">
+              See beyond the horizon. Your vision transcends the pull of doubt.
+            </p>
+          </div>
+        </div>
+
+        <div class="motivation-card" data-float-speed="1.0">
+          <div class="card-inner">
+            <div class="card-number">04</div>
+            <h3 class="card-title">Limitless Force</h3>
+            <p class="card-text">
+              Harness the energy within. You are the architect of your own
+              reality.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Crystal Orbs -->
+      <div class="orbs-container">
+        <div class="crystal-orb" data-orb-speed="1.5"></div>
+        <div class="crystal-orb" data-orb-speed="0.9"></div>
+        <div class="crystal-orb" data-orb-speed="1.8"></div>
+      </div>
+
+      <!-- Particle System -->
+      <canvas id="particleCanvas"></canvas>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
